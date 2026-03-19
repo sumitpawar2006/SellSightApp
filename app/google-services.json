@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "219911197581",
+    "project_id": "sellsight-8e62c",
+    "storage_bucket": "sellsight-8e62c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:219911197581:android:6225b21272195a21bde3c4",
+        "android_client_info": {
+          "package_name": "com.sellsight.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCK_Zf3MTwTdkehUcKOJt30595bOeWYzeU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
